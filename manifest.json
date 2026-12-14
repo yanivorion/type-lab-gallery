@@ -2,7 +2,7 @@
   "schema_version": 1,
   "title": "All typography generations",
   "scope": "Saved generation outputs and actual font proofs; sources, references, UI captures, raw tracing diagnostics and duplicate render encodings excluded. Multiple views of one font are labelled as proofs.",
-  "count": 577,
+  "count": 578,
   "counts": {
     "Word directions": 45,
     "Recent image generations": 7,
@@ -11,7 +11,7 @@
     "Compiled Hebrew fonts": 8,
     "Poster applications": 47,
     "Image generation history": 8,
-    "New image generations": 235
+    "New image generations": 236
   },
   "items": [
     {
@@ -6217,6 +6217,17 @@
       "image": "assets/08728bdf18e73a4e1283bf2799cd1110464fd535ed5844f2c33181bcafaf7880.png",
       "original": "assets/08728bdf18e73a4e1283bf2799cd1110464fd535ed5844f2c33181bcafaf7880.png",
       "sha256": "08728bdf18e73a4e1283bf2799cd1110464fd535ed5844f2c33181bcafaf7880"
+    },
+    {
+      "id": "import-b69909b0cbcbdbb8",
+      "title": "Rounded Sans — Studio 2 integration study 02",
+      "category": "New image generations",
+      "status": "Unreviewed image study / not a font",
+      "description": "Original generated alphabet image for a Studio 2 integration test. Image study only; not an installable font or a production-approved design.",
+      "origin": "Wix AI Gateway · GPT Image 2.6 Sunburst",
+      "image": "assets/2d0fc476046cc37c461172682f48422cc1d8a630057b2632e99509a141d39680.png",
+      "original": "assets/2d0fc476046cc37c461172682f48422cc1d8a630057b2632e99509a141d39680.png",
+      "sha256": "2d0fc476046cc37c461172682f48422cc1d8a630057b2632e99509a141d39680"
     }
   ]
 }
