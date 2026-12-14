@@ -2,7 +2,7 @@
   "schema_version": 1,
   "title": "All typography generations",
   "scope": "Saved generation outputs and actual font proofs; sources, references, UI captures, raw tracing diagnostics and duplicate render encodings excluded. Multiple views of one font are labelled as proofs.",
-  "count": 576,
+  "count": 577,
   "counts": {
     "Word directions": 45,
     "Recent image generations": 7,
@@ -11,7 +11,7 @@
     "Compiled Hebrew fonts": 8,
     "Poster applications": 47,
     "Image generation history": 8,
-    "New image generations": 234
+    "New image generations": 235
   },
   "items": [
     {
@@ -6206,6 +6206,17 @@
       "image": "assets/ec676005f38f55cad1fa5dc49853eb6ffadd54c8337c9621810c895940064187.png",
       "original": "assets/ec676005f38f55cad1fa5dc49853eb6ffadd54c8337c9621810c895940064187.png",
       "sha256": "ec676005f38f55cad1fa5dc49853eb6ffadd54c8337c9621810c895940064187"
+    },
+    {
+      "id": "import-69954d684981a6dc",
+      "title": "Studio Current — Studio 2 integration study",
+      "category": "New image generations",
+      "status": "Unreviewed image study / not a font",
+      "description": "Experimental image study generated through the native Studio 2 integration. Reviewed for this integration test; not an installable or production-approved font.",
+      "origin": "Wix AI Gateway · GPT Image 2.6 Sunburst",
+      "image": "assets/08728bdf18e73a4e1283bf2799cd1110464fd535ed5844f2c33181bcafaf7880.png",
+      "original": "assets/08728bdf18e73a4e1283bf2799cd1110464fd535ed5844f2c33181bcafaf7880.png",
+      "sha256": "08728bdf18e73a4e1283bf2799cd1110464fd535ed5844f2c33181bcafaf7880"
     }
   ]
 }
